@@ -1,45 +1,32 @@
-# Welcome " Brain.exe stopped working " 👋
+# Cultorium
 
-Hello Team **" Brain.exe stopped working "** from **BGS College of Engineering and Technology**,
+> **Culture. Travel. Simplified.**
 
-Welcome to the Hackathon! We're excited to have you on board and can't wait to see what you'll build under the theme **"Boosting Culture and Tourism Through Tech"** 
+Cultorium is an AI-powered cultural tourism platform designed to enhance travel experiences through interactive heritage exploration, budget planning, AI travel journaling, and virtual guidance.
 
-## Team Details
+## Features
 
-- **Team Number:** 191  
-- **Team Name:** " Brain.exe stopped working "
-- **Team Leader:** PAVAN N REDDY  
-- **Email:** 1mp22ai037@bgscet.ac.in  
-- **Phone:** 6364696123  
+- **Ava (AI Tour Guide)**: Interactive AI virtual assistant powered by Google Gemini to answer culture and tourism queries.
+- **Heritage Hop**: Interactive map for discovering cultural sites and heritage destinations.
+- **Penny Path**: Smart travel budget calculator and expense planner.
+- **Voyage Vibe**: Digital travel journal to log memories and photos with AI insights.
 
-### Team Members:
-- ASHUTOSH KUMAR 
-- PARIKSHITH N 
-- SRUJAN PATEL 
+## Tech Stack
 
-## Problem Statement
+- **Frontend**: React 19, Vite, Tailwind CSS
+- **Mapping**: Leaflet, React Leaflet
+- **AI Integration**: Google Generative AI (`@google/generative-ai`)
+- **Icons & UI**: Lucide React, Recharts
 
-> **Cultourium - Culture. Travel. Simplified.**
+## Getting Started
 
----
+```bash
+# Navigate into the project folder
+cd Cultourim
 
-### Let's Get Started 
+# Install dependencies
+npm install
 
-This repository has been set up for your hackathon project. Use it to manage your code, collaborate, and share your progress.
-
-**Important Guidelines - Please Read Carefully**
-
-- Do **not** make any commits **before the allotted start date and time**. Early commits may result in getting caught.
-- Commit your work **regularly** to showcase your progress throughout the hackathon.
-
-- Maintain **professionalism and integrity** at all times. Any form of plagiarism or rule-breaking will lead to strict action.
-
-Let's keep it fair, fun, and impactful! 
----
-
-**Good luck, Team " Brain.exe stopped working "! Happy coding!**
-
-If you need any support during the hackathon, don't hesitate to reach out to the co-ordinators.
-
-Cheers,  
-_Advaya Hackathon Team_
+# Start the dev server
+npm run dev
+```
