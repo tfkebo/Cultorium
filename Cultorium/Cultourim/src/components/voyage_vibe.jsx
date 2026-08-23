@@ -1,4 +1,4 @@
-﻿import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { PlusCircle, X, Upload, Send, ChevronLeft } from "lucide-react";
 import { GoogleGenerativeAI } from '@google/generative-ai';
  
@@ -12,7 +12,7 @@ const TravelJournal = () => {
     const [selectedEntry, setSelectedEntry] = useState(null);
     const fileInputRef = useRef(null);
     const modalRef = useRef(null);
-    const key="AIzaSyCffQ9yiCAni2PXXGQanarf00tDCvGEA-Q";
+    const key = "AQ.Ab8RN6IAvqPDplHh71cyf0mW4d9DJmN_fadMEbZHDORpnYsmVw";
     const genAI = new GoogleGenerativeAI(key);
     
     // Load saved journal entries from localStorage on component mount
@@ -81,7 +81,7 @@ const TravelJournal = () => {
 
             try {
                 // Get the model
-                const model = genAI.getGenerativeModel({ model: "gemini-2.0-flash" });
+                const model = genAI.getGenerativeModel({ model: "gemini-3.6-flash" });
 
                 // Prepare content parts
                 const contentParts = [

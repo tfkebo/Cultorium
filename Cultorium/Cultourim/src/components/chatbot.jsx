@@ -1,4 +1,4 @@
-﻿import { SendHorizontal, Image as ImageIcon, X, AudioWaveform } from "lucide-react";
+import { SendHorizontal, Image as ImageIcon, X, AudioWaveform } from "lucide-react";
 import React, { useState, useRef, useEffect } from "react";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import ReactMarkdown from 'react-markdown';
@@ -13,7 +13,7 @@ export default function Chatbot() {
     const [isRecording, setIsRecording] = useState(false);
     const chatContainerRef = useRef(null);
 
-    const key = "AIzaSyCffQ9yiCAni2PXXGQanarf00tDCvGEA-Q"
+    const key = "AQ.Ab8RN6IAvqPDplHh71cyf0mW4d9DJmN_fadMEbZHDORpnYsmVw";
     const genAI = new GoogleGenerativeAI(key);
 
     useEffect(() => {
@@ -34,7 +34,7 @@ export default function Chatbot() {
         setIsLoading(true);
 
         try {
-            const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash-8b", systemInstruction: "you are a very helpful virtual tourguide,You are the best in your field and can answer anything related to cultural and tourism.Dont answer questions other than these topics, like u should not answer questions related to cricket and stuff....say u are limited" });
+            const model = genAI.getGenerativeModel({ model: "gemini-3.6-flash", systemInstruction: "you are a very helpful virtual tourguide,You are the best in your field and can answer anything related to cultural and tourism.Dont answer questions other than these topics, like u should not answer questions related to cricket and stuff....say u are limited" });
 
             const contentParts = [{ text: inputMessage }];
 
@@ -64,8 +64,9 @@ export default function Chatbot() {
 
         } catch (error) {
             console.error("Error generating response:", error);
+            const errorMessage = error?.message || "Sorry, I encountered an error. Please try again.";
             setMessages(prev => [...prev, {
-                text: "Sorry, I encountered an error. Please try again.",
+                text: `Error: ${errorMessage}`,
                 sender: "bot"
             }]);
         } finally {
